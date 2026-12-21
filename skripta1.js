@@ -1,7 +1,5 @@
 window.onload = function() {
     Učitaj(1);
-    document.getElementById("link1").style.opacity="100%";
-    document.getElementById("link1").style.fontSize="25px";
 };
 
 
@@ -233,43 +231,201 @@ const filmoviPodaci = [
                 { vreme: "20:00", sala: "SALA 3", tip: "2D" }
             ]}
         ]
+    },
+    {
+        id: 9,
+        naslov: "INTERSTELLAR",
+        originalniNaslov: "Interstellar",
+        zanr: "Sci-Fi, Drama",
+        trajanje: "2h 49min",
+        pocetakPrikazivanja: "07.11.2014.",
+        opis: "Tim istraživača putuje kroz crvotočinu u potrazi za novim domom za čovečanstvo dok Zemlja postaje nenastanjiva.",
+        glumci: "Matthew McConaughey, Anne Hathaway, Jessica Chastain, Michael Caine",
+        reziser: "Christopher Nolan",
+        tehnologije: "2D, IMAX",
+        slika: "film10.jpg",
+        trailer: "https://www.youtube.com/embed/zSWdZVtXT7E",
+        bioskopi: [
+            { naziv: "MOVIE ZONA UŠĆE SHOPPING CENTER", termine: [
+                { vreme: "15:15", sala: "SALA 1", tip: "IMAX" },
+                { vreme: "20:30", sala: "SALA 4", tip: "2D" }
+            ]},
+            { naziv: "MOVIE ZONA DELTA CITY", termine: [
+                { vreme: "18:00", sala: "SALA 3", tip: "2D" }
+            ]}
+        ]
+    },
+    {
+        id: 10,
+        naslov: "OPPENHEIMER",
+        originalniNaslov: "Oppenheimer",
+        zanr: "Biografija, Drama",
+        trajanje: "3h",
+        pocetakPrikazivanja: "21.07.2023.",
+        opis: "Priča o Robertu Openhajmeru, naučniku koji je predvodio razvoj prve atomske bombe i morao da se suoči sa posledicama svog dela.",
+        glumci: "Cillian Murphy, Emily Blunt, Matt Damon, Robert Downey Jr.",
+        reziser: "Christopher Nolan",
+        tehnologije: "2D, IMAX",
+        slika: "film11.jpg",
+        trailer: "https://www.youtube.com/embed/uYPbbksJxIg",
+        bioskopi: [
+            { naziv: "MOVIE ZONA UŠĆE SHOPPING CENTER", termine: [
+                { vreme: "14:00", sala: "SALA 1", tip: "IMAX" },
+                { vreme: "19:00", sala: "SALA 5", tip: "2D" }
+            ]},
+            { naziv: "MOVIE ZONA BEO SHOPPING CENTER", termine: [
+                { vreme: "18:30", sala: "SALA 2", tip: "2D" }
+            ]},
+            { naziv: "MOVIE ZONA NOVI SAD", termine: [
+                { vreme: "20:15", sala: "SALA 1", tip: "2D" }
+            ]}
+        ]
+    },
+    {
+        id: 11,
+        naslov: "GLADIATOR",
+        originalniNaslov: "Gladiator",
+        zanr: "Akcija, Drama",
+        trajanje: "2h 35min",
+        pocetakPrikazivanja: "05.05.2000.",
+        opis: "Izdani rimski general postaje gladijator i traži osvetu protiv cara koji mu je uništio porodicu.",
+        glumci: "Russell Crowe, Joaquin Phoenix, Connie Nielsen",
+        reziser: "Ridley Scott",
+        tehnologije: "2D",
+        slika: "film12.jpg",
+        trailer: "https://www.youtube.com/embed/owK1qxDselE",
+        bioskopi: [
+            { naziv: "MOVIE ZONA BEO SHOPPING CENTER", termine: [
+                { vreme: "16:30", sala: "SALA 4", tip: "2D" },
+                { vreme: "21:00", sala: "SALA 6", tip: "2D" }
+            ]},
+            { naziv: "MOVIE ZONA KRAGUJEVAC", termine: [
+                { vreme: "19:00", sala: "SALA 2", tip: "2D" }
+            ]}
+        ]
+    },
+    {
+        id: 12,
+        naslov: "TOP GUN: MAVERICK",
+        originalniNaslov: "Top Gun: Maverick",
+        zanr: "Akcija, Drama",
+        trajanje: "2h 10min",
+        pocetakPrikazivanja: "27.05.2022.",
+        opis: "Pit Maverik Mičel nakon više od trideset godina službe obučava novu generaciju pilota za opasnu misiju.",
+        glumci: "Tom Cruise, Miles Teller, Jennifer Connelly, Jon Hamm",
+        reziser: "Joseph Kosinski",
+        tehnologije: "2D, IMAX",
+        slika: "film13.jpg",
+        trailer: "https://www.youtube.com/embed/qSqVVswa420",
+        bioskopi: [
+            { naziv: "MOVIE ZONA UŠĆE SHOPPING CENTER", termine: [
+                { vreme: "13:15", sala: "SALA 6", tip: "IMAX" },
+                { vreme: "18:45", sala: "SALA 2", tip: "2D" }
+            ]},
+            { naziv: "MOVIE ZONA DELTA CITY", termine: [
+                { vreme: "21:30", sala: "SALA 5", tip: "2D" }
+            ]}
+        ]
+    },
+    {
+        id: 13,
+        naslov: "JOKER",
+        originalniNaslov: "Joker",
+        zanr: "Triler, Drama",
+        trajanje: "2h 2min",
+        pocetakPrikazivanja: "04.10.2019.",
+        opis: "Propali komičar Artur Flek tone u ludilo i postaje zloglasni zločinac Džoker.",
+        glumci: "Joaquin Phoenix, Robert De Niro, Zazie Beetz",
+        reziser: "Todd Phillips",
+        tehnologije: "2D",
+        slika: "film14.jpg",
+        trailer: "https://www.youtube.com/embed/zAGVQLHvwOY",
+        bioskopi: [
+            { naziv: "MOVIE ZONA BEO SHOPPING CENTER", termine: [
+                { vreme: "17:15", sala: "SALA 5", tip: "2D" },
+                { vreme: "22:00", sala: "SALA 1", tip: "2D" }
+            ]},
+            { naziv: "MOVIE ZONA NIŠ", termine: [
+                { vreme: "20:45", sala: "SALA 1", tip: "2D" }
+            ]}
+        ]
+    },
+    {
+        id: 14,
+        naslov: "AVATAR: THE WAY OF WATER",
+        originalniNaslov: "Avatar: The Way of Water",
+        zanr: "Sci-Fi, Avantura",
+        trajanje: "3h 12min",
+        pocetakPrikazivanja: "16.12.2022.",
+        opis: "Džejk Salivan sa porodicom beži od novih pretnji i traži utočište kod morskog naroda Na'vi.",
+        glumci: "Sam Worthington, Zoe Saldaña, Sigourney Weaver, Kate Winslet",
+        reziser: "James Cameron",
+        tehnologije: "2D, 3D, IMAX",
+        slika: "film15.jpg",
+        trailer: "https://www.youtube.com/embed/d9MyW72ELq0",
+        bioskopi: [
+            { naziv: "MOVIE ZONA UŠĆE SHOPPING CENTER", termine: [
+                { vreme: "12:30", sala: "SALA 1", tip: "IMAX" },
+                { vreme: "17:30", sala: "SALA 8", tip: "3D" }
+            ]},
+            { naziv: "MOVIE ZONA KRAGUJEVAC", termine: [
+                { vreme: "18:15", sala: "SALA 3", tip: "3D" }
+            ]},
+            { naziv: "MOVIE ZONA NOVI SAD", termine: [
+                { vreme: "19:30", sala: "SALA 2", tip: "2D" }
+            ]}
+        ]
+    },
+    {
+        id: 15,
+        naslov: "SPIDER-MAN: ACROSS THE SPIDER-VERSE",
+        originalniNaslov: "Spider-Man: Across the Spider-Verse",
+        zanr: "Animirani, Akcija",
+        trajanje: "2h 20min",
+        pocetakPrikazivanja: "02.06.2023.",
+        opis: "Majls Morales se vraća u multiverzum gde se susreće sa družinom Spajdermena i suočava sa novom pretnjom.",
+        glumci: "Shameik Moore, Hailee Steinfeld, Oscar Isaac",
+        reziser: "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+        tehnologije: "2D, 3D",
+        slika: "film 16.jpg",
+        trailer: "https://www.youtube.com/embed/shW9i6k8cB0",
+        bioskopi: [
+            { naziv: "MOVIE ZONA DELTA CITY", termine: [
+                { vreme: "14:30", sala: "SALA 4", tip: "2D" },
+                { vreme: "17:00", sala: "SALA 3", tip: "3D" }
+            ]},
+            { naziv: "MOVIE ZONA NIŠ", termine: [
+                { vreme: "16:15", sala: "SALA 2", tip: "2D" }
+            ]}
+        ]
     }
 ];
 
 // ===== MAIN LOAD =====
+function postaviAktivan(n) {
+    for (let i = 1; i <= 3; i++) {
+        document.getElementById("link" + i).classList.toggle("aktivan", i === n);
+    }
+}
+
+function napraviMrezuFilmova() {
+    return '<div class="mreza-filmova">' + filmoviPodaci.map(f => `
+        <div class="film-kartica" onclick="UčitajFilm(${f.id})">
+            <img class="film-slika" src="${f.slika}" alt="${f.naslov}" loading="lazy">
+            <p class="film-naslov">${f.naslov}</p>
+            <p class="film-datum">Početak prikazivanja: ${f.pocetakPrikazivanja}</p>
+        </div>`).join('') + '</div>';
+}
+
 function Učitaj(n){
+    postaviAktivan(n);
     switch(n){
         case 1:
-            document.getElementById("ispis").innerHTML=`
-            <div class="filmovi"> <img onclick="UčitajFilm(0)" id="filmSlika" src="film1.jpg"><p id="glavniNaslov">DEVIL WEARS PRADA 2</p><p id="sporedniNaslov">Početak prikazivanja: 30.06.2026.</p></div>
-            <div class="filmovi"> <img onclick="UčitajFilm(1)" id="filmSlika" src="https://m.media-amazon.com/images/M/MV5BNTdlNTNjNjctYTg2MC00NTFlLTliNTctODFiZjZmNWRkYTVlXkEyXkFqcGc@._V1_.jpg"><p id="glavniNaslov">THE IMMORTAL MAN</p><p id="sporedniNaslov">Početak prikazivanja: 15.05.2026.</p></div>
-            <div class="filmovi"> <img onclick="UčitajFilm(2)" id="filmSlika" src="https://m.media-amazon.com/images/M/MV5BNjIwZWY4ZDEtMmIxZS00NDA4LTg4ZGMtMzUwZTYyNzgxMzk5XkEyXkFqcGc@._V1_.jpg"><p id="glavniNaslov">SINNERS</p><p id="sporedniNaslov">Početak prikazivanja: 30.06.2026.</p></div>
-            <div class="filmovi"> <img onclick="UčitajFilm(3)" id="filmSlika" src="film4.jpg"><p id="glavniNaslov">PROJECT HAIL MARY</p><p id="sporedniNaslov">Početak prikazivanja: 30.06.2026.</p></div>
-            <div class="filmovi"> <img onclick="UčitajFilm(4)" id="filmSlika" src="film5.jpg"><p id="glavniNaslov">F1: THE MOVIE</p><p id="sporedniNaslov">Početak prikazivanja: 30.06.2026.</p></div>
-            <div class="filmovi"> <img onclick="UčitajFilm(5)" id="filmSlika" src="https://m.media-amazon.com/images/S/pv-target-images/3de84cca07fc963b66a01a5465c2638066119711e89c707ce952555783dd4b4f.jpg"><p id="glavniNaslov">THE BATMAN</p><p id="sporedniNaslov">Početak prikazivanja: 30.06.2026.</p></div>
-            <div class="filmovi"> <img onclick="UčitajFilm(6)" id="filmSlika" src="https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"><p id="glavniNaslov">DUNE: PART TWO</p><p id="sporedniNaslov">Početak prikazivanja: 30.06.2026.</p></div>
-            <div class="filmovi"> <img onclick="UčitajFilm(7)" id="filmSlika" src="https://m.media-amazon.com/images/M/MV5BZThlN2M4ZTUtYTU3Mi00MDE5LWFhYWUtNjkxMWEwNjUwNDVhXkEyXkFqcGc@._V1_.jpg"><p id="glavniNaslov">CRIME 101</p><p id="sporedniNaslov">Početak prikazivanja: 30.06.2026.</p></div>
-            <div class="filmovi"> <img onclick="UčitajFilm(8)" id="filmSlika" src="https://m.media-amazon.com/images/M/MV5BNTg2YWNkN2EtMzc1Ny00ZTBhLWFmYTItMmMyNzhjNjhhNmVhXkEyXkFqcGc@._V1_.jpg"><p id="glavniNaslov">MORTAL KOMBAT II</p><p id="sporedniNaslov">Početak prikazivanja: 30.06.2026.</p></div>
-            `
-            document.getElementById("link1").style.opacity="100%";
-            document.getElementById("link1").style.fontSize="25px";
-            document.getElementById("link2").style.opacity="60%";
-            document.getElementById("link2").style.fontSize="20px";
-            document.getElementById("link3").style.opacity="60%";
-            document.getElementById("link3").style.fontSize="20px";
+            document.getElementById("ispis").innerHTML = napraviMrezuFilmova();
             document.getElementById("videi").hidden=false;
-            document.getElementById("footer").style.marginTop="1800px";
             break;
         case 2:
-            
-            document.getElementById("link1").style.opacity="60%";
-            document.getElementById("link1").style.fontSize="20px";
-            document.getElementById("link2").style.opacity="100%";
-            document.getElementById("link2").style.fontSize="25px";
-            document.getElementById("link3").style.opacity="60%";
-            document.getElementById("link3").style.fontSize="20px";
             document.getElementById("videi").hidden=false;
-            document.getElementById("footer").style.marginTop="-10px";
             // Grupisanje filmova po bioskopu
             const bioskopiMapa = {};
             const bioskopiAdrese = {
@@ -325,14 +481,7 @@ function Učitaj(n){
             document.getElementById("ispis").innerHTML = `<div class="bios-kontejner">${bioskopiHTML2}</div>`;
             break;
         case 3:
-            document.getElementById("link1").style.opacity="60%";
-            document.getElementById("link1").style.fontSize="20px";
-            document.getElementById("link2").style.opacity="60%";
-            document.getElementById("link2").style.fontSize="20px";
-            document.getElementById("link3").style.opacity="100%";
-            document.getElementById("link3").style.fontSize="25px";
             document.getElementById("videi").hidden=false;
-            document.getElementById("footer").style.marginTop="100px";
             document.getElementById("ispis").innerHTML=`<div class="tekst">
             <br><br>
             <h2 id="tekstVeliki"><b>ZAKUP BIOSKOPSKIH SALA</b></h2>
@@ -364,8 +513,8 @@ function Učitaj(n){
             11070 Novi Beograd<br>
             </p>
             <p>
-            Telefon: <a href="#" style="color:red;text-decoration:underline">+381 11 2233 445</a><br>
-            E-Mail adresa: <a href="#" style="color:red;text-decoration:underline">marketing@moviezona.rs</a><br>
+            Telefon: <a href="#" style="color:var(--zlato);text-decoration:underline">+381 11 2233 445</a><br>
+            E-Mail adresa: <a href="#" style="color:var(--zlato);text-decoration:underline">marketing@moviezona.rs</a><br>
             </p>
             </div>
             `;
